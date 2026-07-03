@@ -1,0 +1,5 @@
+<?php $page_title='Login - VenuB Care'; include 'includes/header.php';
+if (is_post()) { verify_csrf(); $email=trim($_POST['email']??''); $pass=$_POST['password']??''; $stmt=$pdo->prepare('SELECT * FROM users WHERE email=? AND status=1 LIMIT 1'); $stmt->execute([$email]); $user=$stmt->fetch(); if($user && password_verify($pass,$user['password'])){ login_user($user); flash('success','Welcome back, '.$user['name']); redirect($user['role'].'/dashboard.php'); } else flash('danger','Invalid email or password.'); }
+?>
+<section class="section"><div class="container"><div class="card form-card"><h2>Login</h2><p class="muted">Demo password for seeded accounts: <strong>password</strong></p><form method="post" data-validate><?php csrf_field(); ?><div class="form-group"><label>Email</label><input type="email" name="email" required></div><div class="form-group"><label>Password</label><input type="password" name="password" required></div><button class="btn">Login</button></form></div></div></section>
+<?php include 'includes/footer.php'; ?>

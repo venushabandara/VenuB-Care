@@ -1,0 +1,1 @@
+<aside class="sidebar"><h2>Patient Portal</h2><p><?= e(current_user()['name']) ?></p><a href="dashboard.php">Dashboard</a><a href="../appointment.php">Book Appointment</a><a href="appointments.php">Appointment History</a><a href="prescriptions.php">Prescriptions</a><a href="profile.php">Update Profile</a><a href="../logout.php">Logout</a></aside>

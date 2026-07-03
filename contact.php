@@ -1,0 +1,3 @@
+<?php $page_title='Contact - VenuB Care'; include 'includes/header.php'; ?>
+<section class="section"><div class="container"><div class="section-title"><h2>Contact VenuB Care</h2></div><div class="grid grid-2"><div class="card"><h3>Hospital Details</h3><p><strong>Address:</strong><br>No. 125, Galle Road,<br>Colombo 03, Sri Lanka</p><p><strong>Phone:</strong> +94 11 234 5678<br><strong>Emergency:</strong> 1990<br><strong>Email:</strong> contact@venubcare.lk</p><p><strong>Working Hours:</strong><br>Monday - Saturday: 8.00 AM - 8.00 PM<br>Sunday: 8.00 AM - 2.00 PM</p></div><div class="card"><h3>Google Map Placeholder</h3><div class="map-placeholder">Map: Galle Road, Colombo 03</div></div></div></div></section>
+<?php include 'includes/footer.php'; ?>
